@@ -11,49 +11,49 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   51 hrs 17 mins      ███████████░░░░░░░░░░░░░░   45.38 % 
-Markdown                 20 hrs 14 mins      ████░░░░░░░░░░░░░░░░░░░░░   17.91 % 
-Other                    13 hrs 24 mins      ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-Rust                     13 hrs              ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
-Bash                     7 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+Python                   38 hrs 8 mins       ███████████░░░░░░░░░░░░░░   42.85 % 
+Markdown                 17 hrs 59 mins      █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Rust                     12 hrs 19 mins      ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Other                    8 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
+Bash                     5 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
 
 🔥 Editors: 
-Codex Vscode             94 hrs 23 mins      █████████████████████░░░░   83.51 % 
-Antigravity Desktop      9 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 % 
-Codex CLI                7 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.66 % 
-Codex Exec               1 hr 37 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
-Antigravity CLI          8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Codex Vscode             79 hrs 41 mins      ██████████████████████░░░   89.52 % 
+Antigravity Desktop      5 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
+Codex CLI                3 hrs 38 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
+Codex Exec               20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Linux                    102 hrs 21 mins     ███████████████████████░░   90.56 % 
-Mac                      10 hrs 40 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   09.44 % 
+Linux                    83 hrs 51 mins      ████████████████████████░   94.19 % 
+Mac                      5 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 113 hrs 1 min (100.0%)
+⏱ AI Coding Time: 89 hrs 1 min (100.0%)
 
-✍️ 116,756 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 80,640 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 181,464,491 Input Tokens, 43,245,896 Output Tokens
+🔤 139,055,821 Input Tokens, 35,892,247 Output Tokens
 
-💵 $15394.64 Estimated AI Cost This Week
+💵 $13646.91 Estimated AI Cost This Week
 
-🧠 841 AI Sessions, 1063 AI Prompts
+🧠 496 AI Sessions, 785 AI Prompts
 
-GPT                      115,791 lines       █████████████████████████   98.70 % 
-K                        1,527 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.30 % 
+GPT                      80,666 lines        █████████████████████████   98.25 % 
+K                        1,439 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Antigravity-Desktop      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,006 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📚 Verbose Prompter — average 1,999 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/12/2026 03:52:50 UTC
+ Last Updated on 10/12/2026 07:49:49 UTC
 <!--END_SECTION:waka-->
