@@ -11,47 +11,46 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   24 hrs 29 mins      ███████████░░░░░░░░░░░░░░   44.78 % 
-Markdown                 9 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
-Other                    7 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
-Rust                     7 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.29 % 
-Bash                     3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.75 % 
+Python                   15 hrs 17 mins      ████████████░░░░░░░░░░░░░   46.98 % 
+Other                    7 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   22.51 % 
+Rust                     3 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
+Markdown                 3 hrs 46 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+Bash                     1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
 
 🔥 Editors: 
-Codex Vscode             47 hrs 24 mins      ██████████████████████░░░   86.70 % 
-Antigravity Desktop      7 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
-Codex Exec               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
-Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Codex Vscode             25 hrs 23 mins      ████████████████████░░░░░   78.02 % 
+Antigravity Desktop      7 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
+Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    54 hrs 39 mins      █████████████████████████   99.93 % 
-Mac                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Linux                    31 hrs 50 mins      ████████████████████████░   97.82 % 
+Mac                      42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 54 hrs 41 mins (100.0%)
+⏱ AI Coding Time: 32 hrs 33 mins (100.0%)
 
-✍️ 44,600 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 26,553 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 57,469,296 Input Tokens, 14,139,666 Output Tokens
+🔤 25,064,689 Input Tokens, 6,960,542 Output Tokens
 
-💵 $4749.49 Estimated AI Cost This Week
+💵 $2639.12 Estimated AI Cost This Week
 
-🧠 170 AI Sessions, 18 AI Prompts
+🧠 114 AI Sessions, 21 AI Prompts
 
-GPT                      46,438 lines        █████████████████████████   99.59 % 
-K                        193 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
+GPT                      28,190 lines        █████████████████████████   99.32 % 
+K                        193 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,167 characters per prompt
+📚 Verbose Prompter — average 4,182 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 12/12/2026 09:51:36 UTC
+ Last Updated on 13/12/2026 07:40:33 UTC
 <!--END_SECTION:waka-->
