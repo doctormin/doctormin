@@ -1,9 +1,9 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=doctormin&style=flat&label=Profile+Views&color=blue)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C563%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C566%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C134%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C158%20hrs%2048%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -11,47 +11,47 @@
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    76 hrs 31 mins      ██████████████████████░░░   86.44 % 
-Markdown                 8 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
-Python                   3 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-TeX                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Other                    77 hrs 8 mins       ████████████████████░░░░░   80.06 % 
+Python                   9 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+Markdown                 9 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.43 % 
+TSV                      29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+HTML                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 🔥 Editors: 
-Codex Vscode             84 hrs 50 mins      ████████████████████████░   95.85 % 
-Antigravity Desktop      2 hrs 56 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
-Codex CLI                43 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.82 % 
+Codex Vscode             93 hrs 44 mins      ████████████████████████░   97.29 % 
+Antigravity Desktop      2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+Codex CLI                9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Mac                      84 hrs 30 mins      ████████████████████████░   95.47 % 
-Linux                    4 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+Mac                      95 hrs 24 mins      █████████████████████████   99.01 % 
+Linux                    56 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 88 hrs 31 mins (100.0%)
+⏱ AI Coding Time: 96 hrs 21 mins (100.0%)
 
-✍️ 1,093 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 5,013 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 63,753,804 Input Tokens, 10,274,410 Output Tokens
+🔤 74,256,551 Input Tokens, 12,387,181 Output Tokens
 
-💵 $3580.73 Estimated AI Cost This Week
+💵 $4063.32 Estimated AI Cost This Week
 
-🧠 85 AI Sessions, 187 AI Prompts
+🧠 88 AI Sessions, 190 AI Prompts
 
-GPT                      1,048 lines         ████████████████████████░   95.88 % 
-Codex-Vscode             45 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+GPT                      5,015 lines         █████████████████████████   100.00 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,946 characters per prompt
+📚 Verbose Prompter — average 2,254 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/12/2026 23:54:39 UTC
+ Last Updated on 31/12/2026 23:50:14 UTC
 <!--END_SECTION:waka-->
